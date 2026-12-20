@@ -1,6 +1,6 @@
 # k-perf-regress
 
-K1192 · 回归显著性比较 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1192 · 回归显著性比较 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 性能回归显著性比较器，强制基线与候选样本数均不低于 3，计算均值变化千分比并按容忍阈值判定回归。
 
@@ -11,7 +11,7 @@ K1192 · 回归显著性比较 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import perf_regress;`：
 
 ```sh
-k add kense-labs/k-perf-regress --version "^0.1.0"
+k add kense-labs/k-perf-regress --version "^0.1.1"
 k lock
 k audit
 ```
