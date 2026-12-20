@@ -1,0 +1,8 @@
+{
+  "scope": "性能回归显著性比较器，强制基线与候选样本数均不低于 3，计算均值变化千分比并按容忍阈值判定回归。",
+  "domain": "样本数不足与基线/候选均值变化跨回归阈值共 32 组比较验证。",
+  "mutant": [
+    "    let regressed = delta_permille > tolerance_permille;",
+    "    let regressed = delta_permille >= tolerance_permille;"
+  ]
+}
