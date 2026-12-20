@@ -1,4 +1,4 @@
-namespace core;
+namespace perf_regress_core;
 
 import std;
 

@@ -1,7 +1,7 @@
 namespace perf_regress;
 
 import std;
-import .internal.core;
+import .internal.perf_regress_core;
 
 struct RegressionReport {
     ok:             bool = false,
@@ -23,8 +23,8 @@ fn compare_baseline(base: const i64[:], cand: const i64[:], tolerance_permille: 
     }
     for i in 0..base.len { if base[i] <= 0 { return RegressionReport { ok: false, rc: 1, .. }; } }
     for i in 0..cand.len { if cand[i] <= 0 { return RegressionReport { ok: false, rc: 1, .. }; } }
-    let bm = core::mean_i64(base);
-    let cm = core::mean_i64(cand);
+    let bm = perf_regress_core::mean_i64(base);
+    let cm = perf_regress_core::mean_i64(cand);
     let delta_permille = ((cm - bm) * 1000) / bm;
     let regressed = delta_permille > tolerance_permille;
     return RegressionReport {

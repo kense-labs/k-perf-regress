@@ -1,6 +1,6 @@
 package {
     name = "perf_regress"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1192 K 回归显著性比较 (系统互操作 / 性能工程)"
